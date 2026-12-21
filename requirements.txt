@@ -1,0 +1,9 @@
+# Ambiente de execução do estudo (Python 3.12)
+# numpy < 2.0: as rodas do numpy 2.x exigem SSE4.2; CPUs antigas (ex.: Pentium T4500) dão "Illegal instruction"
+OpenDSSDirect.py==0.9.4
+dss-python==0.15.7
+dss-python-backend==0.14.5
+numpy>=1.26,<2.0
+pandas>=2.2,<3
+matplotlib>=3.8,<3.10
+pyogrio==0.12.1
