@@ -21,12 +21,12 @@ com controles volt-var e volt-watt (IEEE Std 1547-2018, Categoria B).
 - numpy, pandas, matplotlib
 - bdgd2opendss 1.2.5 (apenas para reconverter a BDGD)
 
-Instalação:
-```bash
-pip install -r requirements.txt
-
 ## Scripts
 - scripts que foram usados no Google Colab
 https://colab.research.google.com/drive/1YUFypL8tihRrlAs1c0t-yWzU-KjMCj47?usp=sharing
 ## Artigo de Latex do Projeto no formato IEEE
 https://www.overleaf.com/project/6b2834be323f9be3db520660/share#855db5177f2bf875e6c0c95ec3bc6a1c509821062604c55d
+
+Instalação:
+```bash
+pip install -r requirements.txt
